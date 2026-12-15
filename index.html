@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI時短術 実践ワークシート</title>
+<style>
+:root{--bg:#f6f8fb;--card:#fff;--text:#1e2430;--sub:#58606e;--line:#d5dce6;--main:#1f3a5f;--accent:#f28c28;--ok:#1b7a3d;--warn:#b23b1e;--warnbg:#fff6f2}
+@media (prefers-color-scheme: dark){:root{--bg:#12161d;--card:#1b212b;--text:#e8ecf2;--sub:#a3acba;--line:#323b49;--main:#8db4e8;--accent:#f5a04d;--ok:#6cd391;--warn:#f08f72;--warnbg:#2a1d1a}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.8 -apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+header{background:var(--main);color:#fff;padding:28px 16px}
+@media (prefers-color-scheme: dark){header{background:#243249}}
+.wrap{max-width:820px;margin:0 auto;padding:0 16px}
+header .wrap{padding:0}
+h1{margin:0 0 6px;font-size:1.6rem;line-height:1.4}
+header p{margin:0;opacity:.9}
+nav{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px;overflow-x:auto;padding:8px 16px}
+nav a{white-space:nowrap;padding:6px 12px;border-radius:999px;border:1px solid var(--line);color:var(--text);text-decoration:none;font-size:.92rem}
+section{padding:28px 0 8px;scroll-margin-top:56px}
+h2{font-size:1.3rem;border-left:6px solid var(--accent);padding-left:10px;margin:0 0 10px;line-height:1.4}
+.step{color:var(--accent);font-weight:700;font-size:.9rem;display:block}
+.note{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:12px 0;color:var(--sub);font-size:.95rem}
+.note.warn{border-color:var(--warn);background:var(--warnbg)}
+a.dl,button.reset{display:inline-block;font:inherit;font-size:.95rem;padding:9px 16px;border-radius:8px;border:0;background:var(--ok);color:#fff;cursor:pointer;text-decoration:none;margin:4px 8px 4px 0}
+button.reset{background:transparent;color:var(--text);border:1px solid var(--line)}
+ul.chk{list-style:none;padding:0;margin:0 0 .8em}
+ul.chk li{padding:.45em .2em;border-bottom:1px solid var(--line)}
+ul.chk label{display:flex;gap:.6em;align-items:flex-start;cursor:pointer}
+ul.chk input{margin-top:.38em;width:1.15em;height:1.15em;flex:none}
+ul.chk input:checked + span{color:var(--sub);text-decoration:line-through;text-decoration-thickness:1px}
+label.f{display:block;font-weight:700;margin:14px 0 4px}
+textarea{width:100%;font:inherit;line-height:1.7;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--text);resize:vertical}
+.small{color:var(--sub);font-size:.9rem}
+footer{padding:28px 0 60px;color:var(--sub);font-size:.9rem}
+.std{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--text)}
+@media (max-width:480px){h1{font-size:1.35rem}}
+@media print{header,nav,.btns{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>AI時短術 実践ワークシート</h1>
+<p>『発達障害グレーゾーンのためのAI時短術 仕事も家庭もまわす』読者特典</p>
+</div></header>
+<nav><div class="wrap"><a href="#pdf">PDF</a><a href="#s1">STEP 1 タスク分解チェックリスト</a><a href="#s2">STEP 2 リマインド設計シート</a><a href="#s3">STEP 3 献立メモ・家事分担表</a><a href="#s4">STEP 4 家族の予定整理シート</a><a href="#s5">STEP 5 今週の振り返り</a></div></nav>
+<main class="wrap">
+
+<section id="top">
+<div class="note warn"><strong>はじめにお読みください。</strong>本書・本特典は医療的な診断・治療を目的としたものではありません。強いお悩みがある場合は、医療機関や地域の相談窓口にご相談ください。AIの回答には誤りが含まれることがあるため、重要な内容は必ずご自身で確認してください。</div>
+<p>完璧に埋めようとしなくて大丈夫です。気になるところから、思いついたことをそのまま書き出してください。5点のワークシートは、このページ上でそのまま入力・チェックできます（入力はこの端末のこのブラウザの中にだけ残り、ほかの端末やほかの人には共有されません。ブラウザの設定によっては残りません）。</p>
+</section>
+
+<section id="pdf">
+<h2>書き込み用のPDF（5ページ）</h2>
+<p>印刷して、ペンで書き込みたい方はこちらです。</p>
+<div class="btns"><a class="dl" href="files/bonus_worksheet.pdf" download>ワークシート（PDF）をダウンロード</a></div>
+</section>
+
+<section id="s1"><h2><span class="step">STEP 1</span>タスク分解チェックリスト</h2><p>本編第3章の「大きすぎるタスクをAIに分解してもらう」流れを、試しながらチェックします。</p>
+<ul class="chk">
+<li><label><input type="checkbox" id="s1c1" data-save><span>今、着手できずに固まっているタスクを1つ思い浮かべた</span></label></li>
+<li><label><input type="checkbox" id="s1c2" data-save><span>そのタスクをAIに伝え、「15分以内で終わる単位まで分解して」と依頼した</span></label></li>
+<li><label><input type="checkbox" id="s1c3" data-save><span>分解されたステップの一覧を確認した</span></label></li>
+<li><label><input type="checkbox" id="s1c4" data-save><span>「一番最初の一歩だけ」をAIに教えてもらった</span></label></li>
+<li><label><input type="checkbox" id="s1c5" data-save><span>その最初の一歩に、実際に着手した</span></label></li>
+<li><label><input type="checkbox" id="s1c6" data-save><span>終わったステップにチェックをつけ、達成感を確認した</span></label></li>
+</ul>
+<label class="f" for="s1f1">Q. 今、着手できずにいるタスクは？</label><textarea id="s1f1" rows="4" data-save></textarea>
+</section>
+<section id="s2"><h2><span class="step">STEP 2</span>リマインド設計シート</h2><p>「二段構えの通知」を自分用に設計します。AIに文面まで考えてもらうのがポイントです。</p>
+<label class="f" for="s2f1">① 絶対に忘れたくないタスク（何を、いつまでに？）</label><textarea id="s2f1" rows="3" data-save></textarea>
+<label class="f" for="s2f2">② 前日の夜のリマインド文面（AIに考えてもらった文面をメモ）</label><textarea id="s2f2" rows="3" data-save></textarea>
+<label class="f" for="s2f3">③ 当日の朝のリマインド文面（AIに考えてもらった文面をメモ）</label><textarea id="s2f3" rows="3" data-save></textarea>
+</section>
+<section id="s3"><h2><span class="step">STEP 3</span>献立メモ・家事分担表</h2><p>本編第6章の「買い物リスト作り」と「家事の見える化」の材料として、今週の献立と家事分担を書き込みます。</p>
+<label class="f" for="s3f1">① 今週の献立（AIに伝える材料メモ）</label><textarea id="s3f1" rows="3" data-save></textarea>
+<label class="f" for="s3f2">② 家事分担：平日担当</label><textarea id="s3f2" rows="2" data-save></textarea>
+<label class="f" for="s3f3">② 家事分担：休日担当</label><textarea id="s3f3" rows="2" data-save></textarea>
+<label class="f" for="s3f4">② 家事分担：不定期タスク（気づいた人がやる）</label><textarea id="s3f4" rows="2" data-save></textarea>
+</section>
+<section id="s4"><h2><span class="step">STEP 4</span>家族の予定整理シート</h2><p>学校のお便りや家族からのメッセージをAIに貼り付け、重複や矛盾がないか確認してもらいます。</p>
+<label class="f" for="s4f1">今月、確認しておきたい家族の予定</label><textarea id="s4f1" rows="5" data-save></textarea>
+</section>
+<section id="s5"><h2><span class="step">STEP 5</span>今週の振り返り</h2><p>一週間の終わりに、AIの力を借りてうまくいったことを書き留めます。</p>
+<label class="f" for="s5f1">Q. 今週、AIの力を借りてうまくいったことは？</label><textarea id="s5f1" rows="4" data-save></textarea>
+</section>
+
+<p><button class="reset" type="button" id="reset">入力とチェックをすべて消す</button></p>
+
+</main>
+<footer><div class="wrap">
+<div class="std">公式LINEでできること: ① 特典の受け取り　② 本の使い方・特典の受け取り・誤記のご連絡（<a href="https://line.me/R/oaMessage/%40994thvzs/?AI%E6%99%82%E7%9F%AD%E7%9B%B8%E8%AB%87">LINEで「AI時短相談」を送る</a>と、受付フォームをご案内します）。※ 医療的な診断や服薬のご相談、法的な判断、お勤め先の規則に関する個別の判断はお受けできません。</div>
+<p>本書・本特典は医療的な診断・治療を目的としたものではありません。強いお悩みがある場合は、医療機関や地域の相談窓口にご相談ください。AIの回答には誤りが含まれることがあるため、重要な内容は必ずご自身で確認してください。</p>
+<p>この特典は本書の補足資料です。受け取りは任意です。特典の配布方法は、予告なく変更・終了する場合があります。</p>
+</div></footer>
+<script>
+(function(){
+  var KEY='gz-ai-jitan-bonus-v1';
+  var els=[].slice.call(document.querySelectorAll('[data-save]'));
+  var saved={};
+  try{ saved=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){ saved={}; }
+  function save(){ var o={}; els.forEach(function(e){ var v=(e.type==='checkbox')?(e.checked?1:0):e.value; if(v) o[e.id]=v; }); try{ localStorage.setItem(KEY, JSON.stringify(o)); }catch(e){} }
+  els.forEach(function(e){
+    var v=saved[e.id];
+    if(v){ if(e.type==='checkbox') e.checked=true; else e.value=v; }
+    e.addEventListener(e.type==='checkbox'?'change':'input', save);
+  });
+  var r=document.getElementById('reset');
+  if(r) r.addEventListener('click', function(){
+    if(!window.confirm('入力とチェックをすべて消しますか？')) return;
+    els.forEach(function(e){ if(e.type==='checkbox') e.checked=false; else e.value=''; }); save();
+  });
+})();
+</script>
+</body>
+</html>
